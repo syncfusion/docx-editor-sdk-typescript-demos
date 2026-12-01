@@ -18,7 +18,7 @@ import { isNullOrUndefined } from '@syncfusion/ej2-base';
     bindToDocumentBtn.appendTo('#BindToDocument');
     let bindToFormBtn: Button = new Button();
     bindToFormBtn.appendTo('#BindToForm');
-    let hostUrl: string = 'http://localhost:62529/api/documenteditor/';
+    let hostUrl: string = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/';
     let container: DocumentEditorContainer = new DocumentEditorContainer({ serviceUrl:hostUrl,enableToolbar: true, height: '100%' });
     DocumentEditorContainer.Inject(Toolbar);
     container.toolbarItems = ['New', 'Open', 'Separator', 'Undo',

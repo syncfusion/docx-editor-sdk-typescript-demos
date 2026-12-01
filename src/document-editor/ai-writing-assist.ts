@@ -31,7 +31,7 @@ interface AzureAIRequestOptions {
   const container: DocumentEditorContainer = new DocumentEditorContainer({
     enableToolbar: true,
     height: '99%',
-    serviceUrl: 'http://localhost:62529/api/documenteditor/',
+    serviceUrl: 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/',
     toolbarItems: [
       'New',
       'Open',

@@ -27,7 +27,7 @@ interface AzureAIRequestOptions {
     enableToolbar: true,
     height: '99%',
     width: '100%',
-    serviceUrl: 'http://localhost:62529/api/documenteditor/'
+    serviceUrl: 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/'
   });
 
   container.created = () => {

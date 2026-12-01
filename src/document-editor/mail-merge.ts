@@ -11,7 +11,7 @@ import { Dialog, DialogUtility } from '@syncfusion/ej2-popups';
 // tslint:disable:max-func-body-length
 (window as any).default = (): void => {
     loadCultureFiles();
-    let hostUrl: string = 'http://localhost:62529/api/documenteditor/';
+    let hostUrl: string = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/';
     let container: DocumentEditorContainer = new DocumentEditorContainer({ serviceUrl:hostUrl,enableToolbar: true, height: '100%',
      toolbarItems: [
             'New', 'Open', 'Separator', 'Undo',
@@ -258,7 +258,7 @@ import { Dialog, DialogUtility } from '@syncfusion/ej2-popups';
                 waitingPopUp = document.getElementById('waiting-popup');
                 inActiveDiv = document.getElementById('popup-overlay');
                 showHideWaitingIndicator(true);
-                let baseUrl: string = 'http://localhost:62529/api/documenteditor/MailMerge';
+                let baseUrl: string = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/MailMerge';
                 let httpRequest: XMLHttpRequest = new XMLHttpRequest();
                 httpRequest.open('POST', baseUrl, true);
                 httpRequest.setRequestHeader('Content-Type', 'application/json;charset=UTF-8');
