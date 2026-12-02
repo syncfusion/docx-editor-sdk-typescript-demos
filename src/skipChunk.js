@@ -1,1 +1,0 @@
-window.sampleSkip = ["document-editor","ej2-pdf-lib","ej2-pdfviewer-lib"]

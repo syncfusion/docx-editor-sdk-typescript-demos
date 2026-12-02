@@ -7,7 +7,7 @@ import * as data from './data-compare-documents.json';
  */
 (window as any).default = (): void => {
     loadCultureFiles();
-    let serviceUrl: string = 'http://localhost:62529/api/documenteditor/';
+    let serviceUrl: string = 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/';
     // Load necessary modules
     DocumentEditorContainer.Inject(Toolbar);
     

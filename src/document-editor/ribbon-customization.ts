@@ -71,7 +71,7 @@ function formatSave(type: string) {
         toolbarMode: 'Ribbon',
         ribbonLayout: 'Classic',
         height: '100%',
-        serviceUrl: 'http://localhost:62529/api/documenteditor/',
+        serviceUrl: 'https://document.syncfusion.com/web-services/docx-editor/api/documenteditor/',
         fileMenuItems: [
             'New',
             'Open',
